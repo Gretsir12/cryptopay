@@ -1,0 +1,22 @@
+services:
+  payments:
+    build: .
+    ports:
+      - "127.0.0.1:8003:8003"
+    container_name: payments
+    networks:
+      - cryptoPay
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: payment-redis
+    ports:
+      - "127.0.0.1:6379:6379"
+    networks:
+      - cryptoPay
+    restart: unless-stopped
+
+networks:
+  cryptoPay:
+    external: true

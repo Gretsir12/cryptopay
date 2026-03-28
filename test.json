@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "result": {
+        "check_id": 2265608,
+        "hash": "CQFjolwy3218",
+        "asset": "USDT",
+        "amount": "0.13091014",
+        "bot_check_url": "https://t.me/CryptoTestnetBot?start=CQFjolwy3218",
+        "status": "active",
+        "created_at": "2026-02-02T21:19:20.755Z"
+    }
+}
